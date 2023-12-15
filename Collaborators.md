@@ -21,16 +21,6 @@
 [LinkedIn](https://www.linkedin.com/in/emilyannrosenberg/) | [GitHub](https://github.com/emilyrosenberg)
 
 
-### Jake Green
-
-**Blurb about team member to go here**
-
-<img src="https://media.licdn.com/dms/image/C4D03AQFHoVEjbhjBXg/profile-displayphoto-shrink_800_800/0/1594716383170?e=1707955200&v=beta&t=mK4CJP1XSztgtvD_sdT3-91Uvk62RMPQzEB7kY2F-CA" height="200" />
-
-
-[LinkedIn](https://www.linkedin.com/in/yakiv-b-250831a4/) | [GitHub](https://github.com/YakivBrychuk)
-
-
 ### Jonathan Zakrisson
 
 **Blurb about team member to go here**
@@ -59,3 +49,13 @@ Code Institute alumna and hackteam member. Working as a Junior Software Develope
 
 
 [LinkedIn](https://www.linkedin.com/in/markbutler1991/) | [GitHub](https://github.com/Mbutler1991/)
+
+
+### Yakiv Brychuk
+
+**Blurb about team member to go here**
+
+<img src="https://media.licdn.com/dms/image/C4D03AQFHoVEjbhjBXg/profile-displayphoto-shrink_800_800/0/1594716383170?e=1707955200&v=beta&t=mK4CJP1XSztgtvD_sdT3-91Uvk62RMPQzEB7kY2F-CA" height="200" />
+
+
+[LinkedIn](https://www.linkedin.com/in/yakiv-b-250831a4/) | [GitHub](https://github.com/YakivBrychuk)
