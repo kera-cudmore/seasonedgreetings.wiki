@@ -1,9 +1,9 @@
-## Meet Team
+## Meet Team The Six Seasons
 
 
 ### Caylin Dewey
 
-**Blurb about team member to go here**
+Aspiring Junior Fullstack Developer | Passionate about Coding and Continuous Learning | Ready to Contribute to Tech Innovations
 
 <img src="https://avatars.githubusercontent.com/u/139876591?v=4" height="200" />
 
@@ -13,7 +13,7 @@
 
 ### Emily Rosenberg
 
-**Blurb about team member to go here**
+Hi! I’m delighted to be working with this team in my first hackathon. My squiggly career path includes writing, research, making and designing costumes, and working backstage. But the tech industry is my favourite so far!
 
 <img src="https://avatars.githubusercontent.com/u/144684086?v=4" height="200" />
 
@@ -23,7 +23,7 @@
 
 ### Jonathan Zakrisson
 
-**Blurb about team member to go here**
+Code Institute alumnus currently studying Software Development at IU - Internationale Hochschule, avid gamer and traveller!
 
 <img src="https://ca.slack-edge.com/T0L30B202-U046C0Q9XDM-e919443f8f19-512" height="200" />
 
@@ -43,7 +43,9 @@ Code Institute alumna and hackteam member. Working as a Junior Software Develope
 
 ### Mark Butler
 
-**Blurb about team member to go here**
+Project Scrum Master.
+
+Code institute student currently working on PP3, reluctant business owner of Lets Start Direct Recruitment until I get a job in the tech world and can fully make the change.
 
 <img src="https://media.licdn.com/dms/image/C5603AQGIFBm0yue7LQ/profile-displayphoto-shrink_800_800/0/1622624508099?e=1707955200&v=beta&t=J-smuqrTQDZDlQjVCTKzOxsCeTlo3dIPK4XJDi2qsuk" height="200" />
 
@@ -53,7 +55,7 @@ Code Institute alumna and hackteam member. Working as a Junior Software Develope
 
 ### Yakiv Brychuk
 
-**Blurb about team member to go here**
+Enrolled in the FullStack Developer course at Code Institute, diligently working on PP2, fervently enthusiastic about the tech world, aspiring to contribute to cutting-edge tech innovations.
 
 <img src="https://media.licdn.com/dms/image/C4D03AQFHoVEjbhjBXg/profile-displayphoto-shrink_800_800/0/1594716383170?e=1707955200&v=beta&t=mK4CJP1XSztgtvD_sdT3-91Uvk62RMPQzEB7kY2F-CA" height="200" />
 
